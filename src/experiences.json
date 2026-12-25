@@ -294,7 +294,7 @@
     
                 ],
                 "start_date": "2024-08-01",
-                "end_date": "2024-10-01",
+                "end_date": "2025-10-01",
                 "technologies": ["python", "django", "restframework", "docker"],
                 "internal_link": "/companies/vedrai",
                 "external_links": []
